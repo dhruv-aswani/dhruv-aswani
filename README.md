@@ -27,10 +27,10 @@ Enterprise policy RAG that cites every answer, refuses when evidence is weak, an
 
 ## What I work with
 
-**Languages & Web:** Python, JavaScript, TypeScript, SQL, React, Next.js
-**Backend & Data:** FastAPI, REST APIs, PostgreSQL, SQLite, Redis, Docker, Git
-**Testing & Delivery:** pytest, Playwright, GitHub Actions
-**Applied AI:** LLM APIs, RAG, prompt engineering, LangChain, LangGraph, MCP
+- **Languages & Web:** Python, JavaScript, TypeScript, SQL, React, Next.js
+- **Backend & Data:** FastAPI, REST APIs, PostgreSQL, SQLite, Redis, Docker, Git
+- **Testing & Delivery:** pytest, Playwright, GitHub Actions
+- **Applied AI:** LLM APIs, RAG, prompt engineering, LangChain, LangGraph, MCP
 
 ## Background
 
