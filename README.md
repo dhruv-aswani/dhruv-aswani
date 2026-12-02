@@ -1,0 +1,47 @@
+# Dhruv Aswani
+
+### Forward Deployed Engineer | Applied AI | Enterprise Automation
+
+I build AI-assisted tools that survive real users: retrieval with citations, backend systems with tests, and automations that remove manual work from enterprise workflows.
+
+Most of my client work is confidential, so I publish sanitized, self-contained versions of the same engineering problems.
+
+---
+
+## Currently
+
+- **Associate Consultant at EY India** (promoted October 2026), building privacy engineering and consent platforms for enterprise clients.
+- Building in public: retrieval systems, evaluation harnesses, and Python services with tests and CI.
+- Learning in the open: hybrid retrieval, agent reliability, and evaluation-driven development.
+
+## Featured project
+
+### [enterprise-rag-copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
+
+Citation-first RAG over enterprise policy documents, with a golden evaluation suite that runs in CI.
+
+- Refuses out-of-corpus questions instead of guessing.
+- Validates every LLM citation against retrieved chunks.
+- 15-case synthetic eval suite: retrieval, citation precision, fact coverage, refusal accuracy.
+- FastAPI, BM25, Docker, GitHub Actions, pytest.
+
+## What I work with
+
+**Languages:** Python, JavaScript, SQL, HTML, CSS
+**Backend:** FastAPI, REST APIs, SQLite, MySQL, pytest, Docker, Git
+**Applied AI:** LLM APIs, prompt engineering, RAG, LangGraph, LangChain, MCP
+**Automation:** Playwright, Chrome DevTools Protocol, SAP, SharePoint, Power Automate
+**Privacy engineering:** CMP, cookie scanning, RoPA, GDPR, DPDP, CCPA, IAB TCF v2.2
+
+## Background
+
+- 1.4+ years at EY India across privacy engineering, applied AI integrations, and enterprise automation.
+- Built a privacy testing platform adopted across 9+ platforms, cutting up to ~16 hours of manual review across ~3 analysts to minutes.
+- Built a 148-endpoint FastAPI consent platform with 400+ tests.
+- B.E. Computer Engineering, Thadomal Shahani Engineering College, Mumbai.
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/dhruvaswani](https://www.linkedin.com/in/dhruvaswani)
+- Email: [dhruvaswani4@gmail.com](mailto:dhruvaswani4@gmail.com)
+- Location: Mumbai, India
