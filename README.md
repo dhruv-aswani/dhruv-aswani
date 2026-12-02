@@ -18,7 +18,7 @@ Most of my client work is confidential, so I publish sanitized, self-contained v
 
 ### [enterprise-rag-copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
 
-Citation-first RAG over enterprise policy documents, with a golden evaluation suite that runs in CI.
+Enterprise policy RAG that cites every answer, refuses when evidence is weak, and proves quality with a 15-case golden eval suite in CI.
 
 - Refuses out-of-corpus questions instead of guessing.
 - Validates every LLM citation against retrieved chunks.
