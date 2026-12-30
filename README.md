@@ -8,11 +8,15 @@ At EY India, I work directly with client teams to find where manual work slows t
 
 ### Privacy reviews from hours to minutes
 
-Each release meant another round of manual checks and reporting. A single build could take up to 16 hours of work across roughly three analysts. I built a Python tool that automated those steps and **cut review time to minutes**. The team adopted it across 9+ mobile and smart TV platforms.
+With every release, analysts had to answer a familiar question. **Which data fields are new, and which have we already reviewed?**
 
-### Consent management across tenants
+I built a Python tool that reads network captures, removes duplicate observations and checks them against the existing inventory. Analysts get an Excel report that separates unfamiliar fields for review. A process that took up to 16 hours per build now takes minutes across 9+ mobile and smart TV platforms.
 
-I translated consent requirements into a FastAPI platform that automates cookie scanning and consent configuration. Different teams needed different access, so I separated tenants and implemented three permission levels. The platform has 148 API endpoints and 400+ automated tests across backend and browser workflows.
+### Testing what happens after a visitor withdraws consent
+
+A banner can show the right choice while tracking cookies remain in the browser. I built Playwright checks that follow a visitor through acceptance and withdrawal, then inspect which cookies remain. Teams can also compare scans to see what changed between releases.
+
+These checks are part of a multi-tenant consent platform I built with FastAPI. It includes 148 endpoints, three access roles and 400+ automated tests across API and browser workflows.
 
 ## Applied AI · [Enterprise RAG Copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
 
