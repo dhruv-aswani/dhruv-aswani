@@ -2,9 +2,9 @@
 
 **Forward Deployed Engineering · Applied AI · Enterprise Automation**
 
-At EY India, I work directly with client teams to find where manual work slows them down. I map the workflow with the people doing it, build and demo a working solution, and take it through testing and handoff.
+At EY India, I look for problems that keep coming up across my team’s projects. I work alongside the analysts doing the reviews, build tools to take repetitive checks off their plate and refine them as the team uses them.
 
-## From client requirements to working software
+## Tools I built for my team
 
 ### Privacy reviews from hours to minutes
 
