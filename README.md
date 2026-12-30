@@ -1,46 +1,29 @@
 # Dhruv Aswani
 
-### Forward Deployed Engineer | Applied AI | Enterprise Automation
+**I find the work teams keep doing by hand and build software that takes it off their plate.**
 
-I build AI-assisted tools that survive real users: retrieval with citations, backend services with tests, and automations that remove manual work from enterprise workflows.
+At EY India, I work with the people doing the reviews, trace where they lose time, and own the solution from the first prototype through testing and handoff.
 
-Most of my client work is confidential, so I publish sanitized, self-contained versions of the same engineering problems.
+## What I’ve automated
+
+**Privacy reviews across 9+ platforms**
+
+A single build could take roughly three analysts up to 16 hours to review. **I cut that to minutes** by building a Python tool that automates the repeated checks and reporting. The team adopted it across 9+ mobile and smart TV platforms.
+
+**Consent management**
+
+I built a multi-tenant FastAPI platform to automate cookie scanning and consent configuration. I designed the backend around tenant isolation and three access roles, with 148 endpoints and 400+ automated tests covering API and browser workflows.
+
+## [Enterprise RAG Copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
+
+**When should a policy search service decline to answer?**
+
+I built this independent project to test retrieval against synthetic policies. When I asked who could delete audit logs, the service cited the right document and gave me the retention period. The policy never specified deletion rights.
+
+I tested five retrieval thresholds. A stricter cutoff prevented three unsupported answers at the cost of eight previously correct ones. I kept the default and documented where the approach breaks down.
+
+[Read the evaluation](https://github.com/dhruv-aswani/enterprise-rag-copilot/blob/main/docs/REFUSAL_STUDY.md) · [Run the API](https://github.com/dhruv-aswani/enterprise-rag-copilot#quickstart) · [Inspect the implementation](https://github.com/dhruv-aswani/enterprise-rag-copilot/blob/main/app/engine.py)
 
 ---
 
-## Currently
-
-- **Associate Consultant at EY India**, building privacy engineering and consent platforms for enterprise clients.
-- Building in public: retrieval systems, evaluation harnesses, and Python services with tests and CI.
-- Current focus: retrieval quality, evaluation-driven development, and agent reliability.
-
-## Featured project
-
-### [enterprise-rag-copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
-
-Enterprise policy RAG that cites every answer, refuses when evidence is weak, and proves quality with a 15-case golden eval suite in CI.
-
-- Refuses to answer when evidence is weak instead of guessing.
-- Validates every LLM citation against retrieved chunks and falls back on invalid output.
-- 15/15 golden cases pass on a synthetic 10-document corpus, with 100% citation precision and refusal accuracy at 0.46 ms p95 retrieval.
-- FastAPI, BM25, Docker, GitHub Actions, pytest.
-
-## What I work with
-
-- **Languages & Web:** Python, JavaScript, TypeScript, SQL, React, Next.js
-- **Backend & Data:** FastAPI, REST APIs, PostgreSQL, SQLite, Redis, Docker, Git
-- **Testing & Delivery:** pytest, Playwright, GitHub Actions
-- **Applied AI:** LLM APIs, RAG, prompt engineering, LangChain, LangGraph, MCP
-
-## Background
-
-- Client-facing engineer at EY India across privacy engineering, applied AI integrations, and enterprise automation.
-- Built a privacy validation platform adopted across 9+ platforms, cutting up to ~16 hours of manual review across ~3 analysts to minutes.
-- Built a 148-endpoint FastAPI consent platform with 400+ tests and 3-role tenant isolation.
-- B.E. Computer Engineering, Thadomal Shahani Engineering College, Mumbai.
-
-## Contact
-
-- LinkedIn: [linkedin.com/in/dhruvaswani](https://www.linkedin.com/in/dhruvaswani)
-- Email: [dhruvaswani4@gmail.com](mailto:dhruvaswani4@gmail.com)
-- Location: Mumbai, India
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/dhruvaswani) · [Email](mailto:dhruvaswani4@gmail.com)
