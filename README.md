@@ -12,11 +12,13 @@ With every release, analysts had to answer a familiar question. **Which data fie
 
 I built a Python tool that reads network captures, removes duplicate observations and checks them against the existing inventory. Analysts get an Excel report that separates unfamiliar fields for review. A process that took up to 16 hours per build now takes minutes across 9+ mobile and smart TV platforms.
 
-### Testing what happens after a visitor withdraws consent
+### End-to-end Consent Management Platform (CMP)
 
-A banner can show the right choice while tracking cookies remain in the browser. I built Playwright checks that follow a visitor through acceptance and withdrawal, then inspect which cookies remain. Teams can also compare scans to see what changed between releases.
+I built a multi-tenant platform for managing consent across web, AMP, Android and iOS. Privacy teams can configure regional rules, preview banners and preference centers, and publish approved changes with version history and rollback.
 
-These checks are part of a multi-tenant consent platform I built with FastAPI. It includes 148 endpoints, three access roles and 400+ automated tests across API and browser workflows.
+The platform records consent, provides receipts and enforces visitor choices across scripts and embedded content. I also built Playwright checks to catch a subtle failure. A banner can show that someone opted out while tracking cookies remain in the browser.
+
+**Engineering scope** · 148 FastAPI endpoints · 400+ automated tests · Android and iOS SDK modules
 
 ## Applied AI · [Enterprise RAG Copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
 
