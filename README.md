@@ -4,6 +4,12 @@
 
 At EY India, I look for problems that keep coming up across my team’s projects. I work alongside the analysts doing the reviews, build tools to take repetitive checks off their plate and refine them as the team uses them.
 
+## Open Source Contributions
+
+**Sarvam AI · [sarvam-mcp #198](https://github.com/sarvamai/sarvam-mcp/pull/198)** · Open
+
+I reproduced a bug where the MCP server counted a missing translation as a success and wrote a blank to the output. My patch validates API responses, keeps completed translations and preserves the original text for unfinished entries. I added 12 regression test cases.
+
 ## Tools I built for my team
 
 ### Privacy reviews from hours to minutes
