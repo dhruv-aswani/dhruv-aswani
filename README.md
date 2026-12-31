@@ -4,12 +4,6 @@
 
 At EY India, I look for problems that keep coming up across my team’s projects. I work alongside the analysts doing the reviews, build tools to take repetitive checks off their plate and refine them as the team uses them.
 
-## Open Source Contributions
-
-**Sarvam AI · [sarvam-mcp #198](https://github.com/sarvamai/sarvam-mcp/pull/198)** · Open
-
-I reproduced a bug where the MCP server counted a missing translation as a success and wrote a blank to the output. My patch validates API responses, keeps completed translations and preserves the original text for unfinished entries. I added 12 regression test cases.
-
 ## Tools I built for my team
 
 ### Privacy reviews from hours to minutes
@@ -25,6 +19,12 @@ I built a multi-tenant platform for managing consent across web, AMP, Android an
 The platform records consent, provides receipts and enforces visitor choices across scripts and embedded content. I also built Playwright checks to catch a subtle failure. A banner can show that someone opted out while tracking cookies remain in the browser.
 
 **Engineering scope** · 148 FastAPI endpoints · 400+ automated tests · Android and iOS SDK modules
+
+## Open Source Contributions
+
+**Sarvam AI · [sarvam-mcp #198](https://github.com/sarvamai/sarvam-mcp/pull/198)** · Open
+
+My patch preserves the original text when the translation API returns an invalid response. I added 12 regression tests.
 
 ## Applied AI · [Enterprise RAG Copilot](https://github.com/dhruv-aswani/enterprise-rag-copilot)
 
